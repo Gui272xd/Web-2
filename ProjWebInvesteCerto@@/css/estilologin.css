@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#principal{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+#topo{
+    background-color: black;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    
+}
+
+#logo{
+    width: 11%;
+    height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(../img/logo.jpeg);
+}
+
+#img_logo {
+    width: 100%;
+    height: 100%;
+    
+}
+
+#menu{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    
+}
+
+#menu ul{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    
+    
+}
+
+#menu ul a{
+    text-decoration: none;
+    color: white;
+}
+
+#btn_menu:hover {
+    color: goldenrod;
+    transition: 0.2s;
+}
+
+#corpo {
+    background-image: url(../img/backgrond.jpeg);
+    height: 80%;
+    width: 100%;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+#campologin{
+    backdrop-filter: blur(10px);
+    font-size: 16pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20%;
+    height: 60%;
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 10px;
+}
+
+#btnlogin{
+    padding: 10%;
+    margin-top: 15%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    background-color: goldenrod;
+    color: white;
+    border-style: hidden;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: large;
+    transition: 0.2s;
+}
+
+#btnlogin:hover {
+    transition: 0.2s;
+    color: black;
+}
+
+#btncadastrar{
+    color: black;
+    padding-top: 10%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    transition: 0.2s;
+}
+#btncadastrar:hover{
+    transition: 0.2s;
+    color: goldenrod;
+}
+
+input{
+    padding: 2%;
+    width: 100%;
+    text-align: center;
+    border-style: hidden;
+    border-radius: 10px;
+    font-size: larger;
+}
